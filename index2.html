@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date and Factorial</title>
+</head>
+
+<body>
+
+<h2>Display Date and Calculate Factorial</h2>
+>
+<button onclick="showDate()">Display Date</button>
+<input type="text" id="date" readonly>
+
+<br><br>
+
+
+<button onclick="factorial()">Calculate Factorial</button>
+
+<script>
+
+
+function showDate() {
+    var today = new Date().toLocaleDateString();
+    document.getElementById("date").value = today;
+}
+
+
+function factorial() {
+
+  
+    var n = prompt("Enter a number to calculate its factorial:");
+
+    n = Number(n);
+
+    var fact = 1;
+
+    for(var i = 1; i <= n; i++) {
+        fact = fact * i;
+    }
+
+
+    alert("The factorial of " + n + " is " + fact);
+}
+
+</script>
+
+</body>
+</html>

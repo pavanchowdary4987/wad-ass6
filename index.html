@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Date</title>
+</head>
+
+<body>
+
+<h2>Click Button to Display Current Date</h2>
+
+<button onclick="showDate()">Display Date</button>
+
+<p id="date"></p>
+
+<script>
+
+function showDate() {
+
+    // get current date
+    var today = new Date();
+
+    // display on page
+    document.getElementById("date").innerHTML = today;
+
+}
+
+</script>
+
+</body>
+</html>

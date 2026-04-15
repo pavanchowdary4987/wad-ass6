@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Toggle</title>
+</head>
+
+<body>
+
+<h2>Password Visibility Toggle</h2>
+
+Password:
+<input type="password" id="pass">
+
+<br><br>
+
+<input type="checkbox" onclick="togglePassword()"> Show Password
+
+<script>
+
+function togglePassword() {
+
+    var p = document.getElementById("pass");
+
+    if(p.type === "password") {
+        p.type = "text";
+    } 
+    else {
+        p.type = "password";
+    }
+
+}
+
+</script>
+
+</body>
+</html>
